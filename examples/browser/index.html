@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Chat through the proxy</title>
+    <style>
+      body {
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+        max-width: 640px;
+        margin: 48px auto;
+        padding: 0 16px;
+        color: #111;
+      }
+      form {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 16px;
+      }
+      input {
+        flex: 1;
+        padding: 8px 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font: inherit;
+      }
+      button {
+        padding: 8px 14px;
+        border: 0;
+        border-radius: 6px;
+        background: #111;
+        color: #fff;
+        font: inherit;
+      }
+      #reply {
+        white-space: pre-wrap;
+        background: #f6f6f6;
+        border-radius: 6px;
+        padding: 12px;
+        min-height: 3em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Chat through the proxy</h1>
+    <form id="sign-in">
+      <input name="email" type="email" placeholder="Email" required />
+      <input name="password" type="password" placeholder="Password" required />
+      <button>Sign in</button>
+    </form>
+    <p id="status">Signed out</p>
+    <form id="ask">
+      <input name="prompt" placeholder="Ask something" required />
+      <button>Send</button>
+    </form>
+    <div id="reply"></div>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "neon-ai-gateway-proxy-node-examples",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "@google/genai": "^3.12.0",
+    "@neon/ai-sdk-provider": "^1.10.0",
+    "ai": "^7.1.16",
+    "openai": "^7.80.0"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.neon
+.vercel
+dist/
+# Session cookie files the guide's terminal steps write
+session.txt
+branch-session.txt
